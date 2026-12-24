@@ -3,42 +3,199 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Городской журнал</title>
+  <title>City Stories</title>
   <link rel="stylesheet" href="./styles/style.css">
 </head>
 <body>
-  <div class="header">
-    <div class="logo">CITY</div>
-    <div class="menu">
-      <a href="#news">Новости</a>
-      <a href="#places">Места</a>
-      <a href="#contacts">Контакты</a>
-    </div>
-  </div>
+  <header class="header">
+    <a class="header__logo" href="#">CITY STORIES</a>
+    <nav class="header__nav" aria-label="Основная навигация">
+      <ul class="header__menu">
+        <li>
+          <a class="header__link" href="#stories">Истории</a>
+        </li>
+        <li>
+          <a class="header__link" href="#route">Маршруты</a>
+        </li>
+        <li>
+          <a class="header__link" href="#facts">Факты</a>
+        </li>
+        <li>
+          <a class="header__link" href="#about">О проекте</a>
+        </li>
+      </ul>
+    </nav>
+    <a class="header__button" href="#stories">Исследовать</a>
+  </header>
 
-  <div class="main">
-    <div class="intro">
-      <h1>Городской журнал</h1>
-      <p>Короткие заметки о событиях, людях и интересных местах.</p>
-    </div>
-
-    <div class="content" id="news">
-      <div class="post">
-        <h2>Открылась новая выставка</h2>
-        <p>В городском центре современного искусства открылась выставка молодых авторов.</p>
+  <main>
+    <section class="hero">
+      <div class="hero__content">
+        <h1 class="hero__title">
+          Город говорит.<br>
+          Нужно только услышать.
+        </h1>
+        <p class="hero__text">
+          Короткие истории, неожиданные места и маршруты,
+          которые помогают увидеть знакомый город по-новому.
+        </p>
+        <a class="hero__button" href="#stories">Смотреть истории</a>
       </div>
-      <div class="post" id="places">
-        <h2>Три места для прогулки</h2>
-        <p>Набережная, старый парк и пешеходная улица подходят для короткого маршрута выходного дня.</p>
+      <div class="hero__illustration">
+        <span class="hero__number">01</span>
+        <div class="hero__circle">
+          <p class="hero__circle-text">
+            СМОТРИ<br>
+            ВНИМАТЕЛЬНЕЕ
+          </p>
+        </div>
       </div>
-    </div>
+    </section>
 
-    <div class="sidebar">
-      <h2>Полезное</h2>
-      <p>Афиша недели</p>
-    </div>
-  </div>
+    <section class="stories" id="stories">
+      <div class="section-head">
+        <h2 class="section-title">Городские истории</h2>
+        <p class="section-desc">
+          Три маршрутные зарисовки о тихих дворах, старых вывесках и местах, мимо которых обычно проходят спеша.
+        </p>
+      </div>
+      <ul class="stories__list">
+        <li class="stories__item">
+          <article class="story-card">
+            <span class="story-card__tag">Архитектура</span>
+            <h3 class="story-card__title">Двор с винтовой лестницей</h3>
+            <p class="story-card__text">
+              Скрытый проход между доходными домами конца XIX века, где сохранилась чугунная решётка и старая брусчатка.
+            </p>
+            <a class="story-card__link" href="#route">Перейти к маршруту →</a>
+          </article>
+        </li>
+        <li class="stories__item">
+          <article class="story-card">
+            <span class="story-card__tag">Детали</span>
+            <h3 class="story-card__title">Неоновая вывеска «Булочная»</h3>
+            <p class="story-card__text">
+              История советской световой вывески 1970-х годов, которую отреставрировали местные жители и волонтёры.
+            </p>
+            <a class="story-card__link" href="#route">Перейти к маршруту →</a>
+          </article>
+        </li>
+        <li class="stories__item">
+          <article class="story-card">
+            <span class="story-card__tag">Набережная</span>
+            <h3 class="story-card__title">Тихий причал у старого моста</h3>
+            <p class="story-card__text">
+              Небольшой спуск к воде вдали от шумных проспектов — лучшая точка для наблюдения за закатом.
+            </p>
+            <a class="story-card__link" href="#route">Перейти к маршруту →</a>
+          </article>
+        </li>
+      </ul>
+    </section>
 
-  <div class="footer" id="contacts">© 2026 Городской журнал</div>
+    <section class="route" id="route">
+      <div class="section-head">
+        <h2 class="section-title">Маршрут выходного дня</h2>
+        <p class="section-desc">
+          Четыре последовательные остановки для неспешной прогулки по историческому центру.
+        </p>
+      </div>
+      <ol class="route__list">
+        <li class="route__step">
+          <time class="route__time" datetime="10:00">10:00</time>
+          <div class="route__info">
+            <h3 class="route__place">Старая площадь и главная арка</h3>
+            <p class="route__note">Сбор у центрального фонтана, обзор панорамы улицы.</p>
+          </div>
+        </li>
+        <li class="route__step">
+          <time class="route__time" datetime="10:45">10:45</time>
+          <div class="route__info">
+            <h3 class="route__place">Переулок мастеров и двор с лестницей</h3>
+            <p class="route__note">Знакомство с кирпичной архитектурой и старинными фасадами.</p>
+          </div>
+        </li>
+        <li class="route__step">
+          <time class="route__time" datetime="11:30">11:30</time>
+          <div class="route__info">
+            <h3 class="route__place">Книжная лавка и кофейня на углу</h3>
+            <p class="route__note">Небольшой перерыв, осмотр архивных фотографий района.</p>
+          </div>
+        </li>
+        <li class="route__step">
+          <time class="route__time" datetime="12:20">12:20</time>
+          <div class="route__info">
+            <h3 class="route__place">Тихий причал у старого моста</h3>
+            <p class="route__note">Финальная точка маршрута с видом на реку и парк.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="facts" id="facts">
+      <div class="section-head">
+        <h2 class="section-title">Город в цифрах</h2>
+        <p class="section-desc">
+          Краткая статистика проекта и исследованных городских локаций.
+        </p>
+      </div>
+      <table class="facts__table">
+        <thead>
+          <tr>
+            <th>Показатель</th>
+            <th>Значение</th>
+            <th>Примечание</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Опубликованные истории</td>
+            <td>48</td>
+            <td>По всем историческим районам города</td>
+          </tr>
+          <tr>
+            <td>Пешие маршруты</td>
+            <td>12</td>
+            <td>Средняя длительность от 1,5 до 3 часов</td>
+          </tr>
+          <tr>
+            <td>Архивные фотографии</td>
+            <td>320+</td>
+            <td>Снимки из городских музеев и личных архивов</td>
+          </tr>
+          <tr>
+            <td>Участники прогулок</td>
+            <td>1 400</td>
+            <td>За последний экскурсионный сезон</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="cta" id="about">
+      <div class="cta__content">
+        <h2 class="cta__title">Знаете необычное место в городе?</h2>
+        <p class="cta__text">
+          Поделитесь своей историей или предложите новую точку для следующего маршрута.
+        </p>
+      </div>
+      <a class="cta__button" href="#stories">Предложить историю</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__brand">
+      <a class="footer__logo" href="#">CITY STORIES</a>
+      <p class="footer__copy">© 2026 City Stories. Учебный проект по семантической вёрстке.</p>
+    </div>
+    <nav class="footer__nav" aria-label="Навигация в подвале">
+      <ul class="footer__menu">
+        <li><a class="footer__link" href="#stories">Истории</a></li>
+        <li><a class="footer__link" href="#route">Маршруты</a></li>
+        <li><a class="footer__link" href="#facts">Факты</a></li>
+        <li><a class="footer__link" href="#about">О проекте</a></li>
+      </ul>
+    </nav>
+  </footer>
 </body>
 </html>

@@ -1,10 +1,366 @@
-* { box-sizing: border-box; }
-body { margin: 0; font-family: Arial, sans-serif; color: #222; }
-.header, .footer { padding: 24px 6vw; background: #ececec; }
-.header { display: flex; justify-content: space-between; align-items: center; }
-.menu { display: flex; gap: 18px; }
-.main { display: grid; grid-template-columns: minmax(0, 1fr) 240px; gap: 32px; padding: 40px 6vw; }
-.intro { grid-column: 1 / -1; }
-.content { display: grid; gap: 24px; }
-.post, .sidebar { padding: 24px; border: 1px solid #bbb; }
-a { color: inherit; }
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #141414;
+  background-color: #f7f7f4;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* HEADER */
+.header {
+  min-height: 92px;
+  padding: 0 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #fff;
+  background-color: #141414;
+}
+
+.header__logo {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.header__menu {
+  display: flex;
+  gap: 40px;
+}
+
+.header__link {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.header__link:hover {
+  opacity: 0.7;
+}
+
+.header__link:focus-visible {
+  outline: 2px solid #d7ff54;
+  outline-offset: 5px;
+}
+
+.header__button {
+  padding: 14px 20px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #141414;
+  background-color: #d7ff54;
+}
+
+/* HERO */
+.hero {
+  min-height: 590px;
+  padding: 66px 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #d7ff54;
+}
+
+.hero__content {
+  max-width: 700px;
+}
+
+.hero__title {
+  margin: 0;
+  font-size: 68px;
+  line-height: 1.05;
+}
+
+.hero__text {
+  max-width: 570px;
+  margin: 32px 0 0;
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.hero__button {
+  display: inline-block;
+  margin-top: 42px;
+  padding: 18px 24px;
+  border-radius: 12px;
+  color: #fff;
+  background-color: #141414;
+}
+
+.hero__illustration {
+  width: 500px;
+  height: 460px;
+  padding: 36px 42px;
+  border-radius: 32px;
+  background-color: #6c5ce7;
+}
+
+.hero__number {
+  color: #d7ff54;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.hero__circle {
+  width: 300px;
+  height: 300px;
+  margin: 50px auto 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: #d7ff54;
+}
+
+.hero__circle-text {
+  margin: 0;
+  font-size: 28px;
+  line-height: 1.2;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* ОБЩИЕ ЗАГОЛОВКИ СЕКЦИЙ */
+.section-head {
+  max-width: 680px;
+  margin-bottom: 40px;
+}
+
+.section-title {
+  margin: 0;
+  font-size: 40px;
+  line-height: 1.15;
+}
+
+.section-desc {
+  margin: 16px 0 0;
+  font-size: 18px;
+  line-height: 1.5;
+  color: #4a4a4a;
+}
+
+/* 1. STORIES */
+.stories {
+  padding: 80px;
+}
+
+.stories__list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.story-card {
+  height: 100%;
+  padding: 32px;
+  border: 1px solid #e2e2dc;
+  border-radius: 24px;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+.story-card__tag {
+  align-self: flex-start;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+  background-color: #6c5ce7;
+}
+
+.story-card__title {
+  margin: 20px 0 12px;
+  font-size: 22px;
+  line-height: 1.25;
+}
+
+.story-card__text {
+  margin: 0 0 24px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #4a4a4a;
+}
+
+.story-card__link {
+  margin-top: auto;
+  font-size: 14px;
+  font-weight: 700;
+  color: #141414;
+}
+
+.story-card__link:hover {
+  text-decoration: underline;
+}
+
+/* 2. ROUTE */
+.route {
+  padding: 80px;
+  background-color: #efefe9;
+}
+
+.route__list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.route__step {
+  padding: 28px 32px;
+  border-radius: 20px;
+  background-color: #fff;
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.route__time {
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #141414;
+  background-color: #d7ff54;
+  flex-shrink: 0;
+}
+
+.route__place {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+
+.route__note {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.45;
+  color: #4a4a4a;
+}
+
+/* 3. FACTS */
+.facts {
+  padding: 80px;
+}
+
+.facts__table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.facts__table th,
+.facts__table td {
+  padding: 20px 24px;
+  text-align: left;
+  border-bottom: 1px solid #e2e2dc;
+}
+
+.facts__table th {
+  font-size: 14px;
+  text-transform: uppercase;
+  color: #fff;
+  background-color: #141414;
+}
+
+.facts__table td:nth-child(2) {
+  font-size: 20px;
+  font-weight: 700;
+  color: #6c5ce7;
+}
+
+.facts__table tr:last-child td {
+  border-bottom: none;
+}
+
+/* 4. CTA */
+.cta {
+  margin: 0 80px 80px;
+  padding: 56px 64px;
+  border-radius: 32px;
+  color: #fff;
+  background-color: #6c5ce7;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.cta__title {
+  margin: 0;
+  font-size: 36px;
+  line-height: 1.15;
+}
+
+.cta__text {
+  margin: 14px 0 0;
+  font-size: 18px;
+  line-height: 1.5;
+  opacity: 0.9;
+}
+
+.cta__button {
+  padding: 18px 28px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #141414;
+  background-color: #d7ff54;
+  flex-shrink: 0;
+}
+
+/* 5. FOOTER */
+.footer {
+  padding: 48px 80px;
+  color: #fff;
+  background-color: #141414;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.footer__logo {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.footer__copy {
+  margin: 10px 0 0;
+  font-size: 14px;
+  color: #a3a3a3;
+}
+
+.footer__menu {
+  display: flex;
+  gap: 32px;
+}
+
+.footer__link {
+  font-size: 14px;
+  color: #e5e5e5;
+}
+
+.footer__link:hover {
+  color: #d7ff54;
+}
